@@ -1,0 +1,27 @@
+new_days: 14
+min_vol24h_usdt: 500000
+max_spread_pct: 0.3
+overheat:
+  pct_1h: 15
+  pct_4h: 30
+  pct_24h: 70
+wick:
+  upper_ratio: 0.6
+  upper_percent: 0.8
+breakdown:
+  retest_delta: 0.4
+  break_window_minutes_min: 30
+  break_window_minutes_max: 90
+scoring:
+  watch_threshold: 4
+  trigger_threshold: 7
+cooldown_minutes: 45
+entry:
+  delta_pct: 0.2
+stop:
+  buffer_pct: 0.5
+signals:
+  late_threshold_pct: 2
+telegram:
+  token: ""
+  chat_id: ""
